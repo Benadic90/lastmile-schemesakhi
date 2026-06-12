@@ -1,0 +1,153 @@
+[
+  {
+    "slug": "pm-kisan",
+    "scope": "central",
+    "state_code": null,
+    "title_en": "PM Kisan Samman Nidhi",
+    "title_local": {
+      "hi": "पीएम किसान सम्मान निधि",
+      "bn": "পিএম কিষাণ সম্মান নিধি",
+      "ta": "பிஎம் கிசான் சம்மான் நிதி",
+      "te": "పీఎం కిసాన్ సమ్మాన్ నిధి",
+      "mr": "पीएम किसान सन्मान निधी"
+    },
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "benefit_amount_inr": 6000,
+    "benefit_kind": "annual_dbt",
+    "benefit_description_en": "₹6,000 per year in three equal instalments of ₹2,000, paid directly to the farmer's bank account.",
+    "criteria_json": {
+      "and": [
+        { "==": [{ "var": "occupation" }, "farmer"] },
+        { ">": [{ "var": "land_acre" }, 0] },
+        { "<=": [{ "var": "land_acre" }, 5] }
+      ]
+    },
+    "docs_required": ["aadhaar", "land_record", "bank_account_with_aadhaar_seeded"],
+    "application_url": "https://pmkisan.gov.in/",
+    "form_template_url": "data/forms/pm-kisan.pdf",
+    "source_url": "https://www.myscheme.gov.in/schemes/pm-kisan",
+    "last_verified_at": "2026-06-10",
+    "next_action_en": "Visit your nearest CSC with Aadhaar, your land record, and your bank passbook. They will help you submit the application."
+  },
+  {
+    "slug": "ladli-behna",
+    "scope": "state",
+    "state_code": "MP",
+    "title_en": "Mukhyamantri Ladli Behna Yojana (Madhya Pradesh)",
+    "title_local": {
+      "hi": "मुख्यमंत्री लाडली बहना योजना"
+    },
+    "ministry": "Government of Madhya Pradesh, Department of Women & Child Development",
+    "benefit_amount_inr": 15000,
+    "benefit_kind": "annual_dbt",
+    "benefit_description_en": "₹1,250 per month (₹15,000 per year) credited directly to women's bank accounts in Madhya Pradesh.",
+    "criteria_json": {
+      "and": [
+        { "==": [{ "var": "gender" }, "f"] },
+        { ">=": [{ "var": "age" }, 21] },
+        { "<=": [{ "var": "age" }, 60] },
+        { "==": [{ "var": "state" }, "MP"] },
+        { "in": [{ "var": "income_band" }, ["bpl", "<3L"]] },
+        { "!=": [{ "var": "occupation" }, "government_employee"] }
+      ]
+    },
+    "docs_required": ["aadhaar", "samagra_id", "bank_account_with_aadhaar_seeded"],
+    "application_url": "https://cmladlibahna.mp.gov.in/",
+    "form_template_url": "data/forms/ladli-behna.pdf",
+    "source_url": "https://cmladlibahna.mp.gov.in/",
+    "last_verified_at": "2026-06-10",
+    "next_action_en": "Apply at your local Gram Panchayat office or CSC with your Samagra ID, Aadhaar, and a bank passbook."
+  },
+  {
+    "slug": "nsap-ignoaps",
+    "scope": "central",
+    "state_code": null,
+    "title_en": "National Social Assistance Programme — Indira Gandhi National Old Age Pension Scheme",
+    "title_local": {
+      "hi": "इंदिरा गांधी राष्ट्रीय वृद्धावस्था पेंशन योजना",
+      "ta": "இந்திரா காந்தி தேசிய முதியோர் ஓய்வூதியத் திட்டம்",
+      "te": "ఇందిరా గాంధీ జాతీయ వృద్ధాప్య పెన్షన్ పథకం",
+      "bn": "ইন্দিরা গান্ধী জাতীয় বার্ধক্য পেনশন প্রকল্প",
+      "mr": "इंदिरा गांधी राष्ट्रीय वृद्धावस्था निवृत्तीवेतन योजना"
+    },
+    "ministry": "Ministry of Rural Development",
+    "benefit_amount_inr": 2400,
+    "benefit_kind": "annual_dbt",
+    "benefit_description_en": "₹200 per month (₹500 if 80+) by the Centre, plus state top-up. Annual ₹2,400 floor.",
+    "criteria_json": {
+      "and": [
+        { ">=": [{ "var": "age" }, 60] },
+        { "==": [{ "var": "income_band" }, "bpl"] }
+      ]
+    },
+    "docs_required": ["aadhaar", "age_proof", "bpl_card", "bank_account_with_aadhaar_seeded"],
+    "application_url": "https://nsap.nic.in/",
+    "form_template_url": "data/forms/nsap-ignoaps.pdf",
+    "source_url": "https://www.myscheme.gov.in/schemes/ignoaps",
+    "last_verified_at": "2026-06-10",
+    "next_action_en": "Visit your nearest CSC or Block Office with Aadhaar, BPL card, age proof, and bank passbook. You can also apply through the Gram Panchayat."
+  },
+  {
+    "slug": "pmay-g",
+    "scope": "central",
+    "state_code": null,
+    "title_en": "Pradhan Mantri Awas Yojana – Gramin",
+    "title_local": {
+      "hi": "प्रधान मंत्री आवास योजना – ग्रामीण",
+      "bn": "প্রধানমন্ত্রী আবাস যোজনা – গ্রামীণ",
+      "ta": "பிரதம மந்திரி ஆவாஸ் யோஜனா – கிராமப்புறம்",
+      "te": "ప్రధాన మంత్రి ఆవాస్ యోజన – గ్రామీణ",
+      "mr": "प्रधान मंत्री आवास योजना – ग्रामीण"
+    },
+    "ministry": "Ministry of Rural Development",
+    "benefit_amount_inr": 130000,
+    "benefit_kind": "one_time",
+    "benefit_description_en": "₹1.20 lakh in plains and ₹1.30 lakh in hilly/difficult areas for the construction of a pucca house with a toilet.",
+    "criteria_json": {
+      "and": [
+        { "==": [{ "var": "income_band" }, "bpl"] },
+        { "==": [{ "var": "habitation" }, "rural"] },
+        { "in": [{ "var": "household_status" }, ["houseless", "kachha_house"]] }
+      ]
+    },
+    "docs_required": ["aadhaar", "secc_2011_record", "bank_account_with_aadhaar_seeded", "job_card_mnrega"],
+    "application_url": "https://pmayg.nic.in/",
+    "form_template_url": "data/forms/pmay-g.pdf",
+    "source_url": "https://www.myscheme.gov.in/schemes/pmay-g",
+    "last_verified_at": "2026-06-10",
+    "next_action_en": "Verify your name in the SECC-2011 priority list at the Gram Panchayat. If listed, the Panchayat itself will start the application; you only need to provide Aadhaar and a bank passbook."
+  },
+  {
+    "slug": "ayushman-bharat-pmjay",
+    "scope": "central",
+    "state_code": null,
+    "title_en": "Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (PM-JAY)",
+    "title_local": {
+      "hi": "आयुष्मान भारत – प्रधान मंत्री जन आरोग्य योजना",
+      "bn": "আয়ুষ্মান ভারত – প্রধানমন্ত্রী জন আরোগ্য যোজনা",
+      "ta": "ஆயுஷ்மான் பாரத் – பிரதம மந்திரி ஜன ஆரோக்கிய திட்டம்",
+      "te": "ఆయుష్మాన్ భారత్ – ప్రధాన మంత్రి జన ఆరోగ్య యోజన",
+      "mr": "आयुष्मान भारत – प्रधान मंत्री जन आरोग्य योजना"
+    },
+    "ministry": "Ministry of Health and Family Welfare",
+    "benefit_amount_inr": 500000,
+    "benefit_kind": "insurance",
+    "benefit_description_en": "Cashless health cover of ₹5 lakh per family per year for secondary and tertiary hospitalisation at any empanelled hospital.",
+    "criteria_json": {
+      "or": [
+        { "==": [{ "var": "secc_2011_listed" }, true] },
+        {
+          "and": [
+            { ">=": [{ "var": "age" }, 70] }
+          ]
+        }
+      ]
+    },
+    "docs_required": ["aadhaar", "ration_card_or_secc_2011_record"],
+    "application_url": "https://beneficiary.nha.gov.in/",
+    "form_template_url": null,
+    "source_url": "https://www.myscheme.gov.in/schemes/pmjay",
+    "last_verified_at": "2026-06-10",
+    "next_action_en": "Check your eligibility at any empanelled hospital, CSC, or by calling 14555. If eligible, the operator will generate your Ayushman card on the spot."
+  }
+]
